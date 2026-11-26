@@ -544,7 +544,6 @@ h3 {
   color: var(--white);
   font-size: clamp(2.5rem, 3.3vw, 3.6rem);
   line-height: 0.98;
-  white-space: nowrap;
 }
 
 .mission-spotlight-heading > p:last-child {
@@ -991,6 +990,38 @@ details p {
   width: min(1160px, calc(100% - 32px));
   margin: 0 auto;
   padding: 62px 0 26px;
+}
+
+.footer-compact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 36px 0;
+}
+
+.footer-compact p {
+  margin: 6px 0 0;
+  color: #52604f;
+  font-size: 0.92rem;
+}
+
+.footer-compact nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-compact nav a {
+  color: #52604f;
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-compact nav a:hover {
+  color: var(--green-deep);
 }
 
 .footer-grid {
